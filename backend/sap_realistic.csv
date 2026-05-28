@@ -1,0 +1,4 @@
+PlantCode,Material,Quantity,Unit,PostingDate,Vendor
+PLT1001,Diesel Fuel,200,liters,2026-05-01,Shell
+PLT1002,Natural Gas,500,gallons,2026-05-02,BP
+PLT1003,Petrol,-10,liters,2026-05-03,IndianOil

@@ -1,0 +1,4 @@
+MeterID,BillingPeriodStart,BillingPeriodEnd,Consumption kWh,Tariff
+ELEC001,2026-04-01,2026-04-30,2400,Commercial
+ELEC002,2026-04-01,2026-04-30,120000,Industrial
+ELEC003,2026-04-01,2026-04-30,3100,Commercial
